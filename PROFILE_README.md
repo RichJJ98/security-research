@@ -20,11 +20,12 @@ Every paper follows the same methodology (the **Rich Research Methodology / RRM*
 
 | CVE | Product | Severity | Focus |
 |---|---|---|---|
-| [CVE-2026-27876](#) | Grafana | 9.1 Critical | SQL Expressions → arbitrary file write → RCE via plugin trust chain |
-| [CVE-2026-23921](#) | Zabbix | 8.7 High | Blind SQLi via `sortfield` parameter in API service layer |
-| [CVE-2024-42327](#) | Zabbix | 9.9 Critical | SQLi in Zabbix API (Harvard CS50/cybersecurity capstone project) |
+| [CVE-2026-27876](https://github.com/RichJJ98/security-research/tree/main/research/CVE-2026-27876-grafana) | Grafana | 9.1 Critical | SQL Expressions → arbitrary file write → RCE via plugin trust chain |
+| [CVE-2026-27880](https://github.com/RichJJ98/security-research/tree/main/research/CVE-2026-27880-grafana) | Grafana | 7.5 High | Unauthenticated feature-flag endpoint → unbounded memory read → DoS |
+| [CVE-2026-23921](https://github.com/RichJJ98/security-research/tree/main/research/CVE-2026-23921-zabbix) | Zabbix | 8.7 High | Blind SQLi via `sortfield` parameter in API service layer |
+| [CVE-2024-42327](https://github.com/RichJJ98/security-research/tree/main/research/CVE-2024-42327-zabbix) | Zabbix | 9.9 Critical | SQLi in Zabbix API (Harvard CS50/cybersecurity capstone project) |
 
-*(Links point to the individual case study folders/repos as they're published.)*
+*(Full methodology and index: [github.com/RichJJ98/security-research](https://github.com/RichJJ98/security-research))*
 
 ---
 

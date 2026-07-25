@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Rich Security Research — Architecture Diagram Template
+  Use this only for diagrams that genuinely need free-form layout beyond
+  what Mermaid can express. See methodology/diagrams.md before using this
+  instead of an inline Mermaid flowchart. Export a PNG/SVG into the
+  publication's local assets/ subfolder after editing, so the diagram
+  still renders for readers who don't open this file in draw.io.
+-->
+<mxfile host="app.diagrams.net" agent="Rich Security Research template" version="24.0.0">
+  <diagram name="Architecture" id="architecture-template">
+    <mxGraphModel dx="800" dy="600" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="850" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <!-- Untrusted zone -->
+        <mxCell id="zone-untrusted" value="Untrusted / External" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;verticalAlign=top;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="40" y="40" width="280" height="200" as="geometry" />
+        </mxCell>
+        <mxCell id="node-actor" value="Actor / Client" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#b85450" vertex="1" parent="1">
+          <mxGeometry x="80" y="100" width="160" height="60" as="geometry" />
+        </mxCell>
+
+        <!-- Trust boundary line -->
+        <mxCell id="boundary" value="Trust boundary" style="endArrow=none;dashed=1;html=1;strokeColor=#666666;fontColor=#666666;labelBackgroundColor=#ffffff" edge="1" parent="1" source="node-actor" target="node-entrypoint">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Trusted zone -->
+        <mxCell id="zone-trusted" value="Application / Trusted Backend" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;verticalAlign=top;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="400" y="40" width="600" height="500" as="geometry" />
+        </mxCell>
+        <mxCell id="node-entrypoint" value="Entry point / API" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#82b366" vertex="1" parent="1">
+          <mxGeometry x="440" y="100" width="160" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="node-component-b" value="Internal component" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#82b366" vertex="1" parent="1">
+          <mxGeometry x="440" y="220" width="160" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="node-store" value="Shared state\n(filesystem / DB / cache)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf" vertex="1" parent="1">
+          <mxGeometry x="440" y="340" width="160" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="node-consumer" value="Downstream trusting consumer" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00" vertex="1" parent="1">
+          <mxGeometry x="700" y="340" width="200" height="60" as="geometry" />
+        </mxCell>
+
+        <mxCell id="edge-1" style="edgeStyle=orthogonalEdgeStyle;html=1;" edge="1" parent="1" source="node-entrypoint" target="node-component-b">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-2" style="edgeStyle=orthogonalEdgeStyle;html=1;" edge="1" parent="1" source="node-component-b" target="node-store">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-3" value="Implicit trust\n(no provenance check)" style="edgeStyle=orthogonalEdgeStyle;html=1;dashed=1;strokeColor=#d79b00;fontColor=#d79b00" edge="1" parent="1" source="node-store" target="node-consumer">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

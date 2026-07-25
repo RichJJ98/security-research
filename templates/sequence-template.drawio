@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Rich Security Research — Sequence Diagram Template
+  Prefer a Mermaid sequenceDiagram inline in the publication (see
+  methodology/diagrams.md). Use this .drawio version only when the
+  sequence needs annotations or layout Mermaid can't express cleanly.
+  Export a PNG/SVG into the publication's local assets/ subfolder after
+  editing.
+-->
+<mxfile host="app.diagrams.net" agent="Rich Security Research template" version="24.0.0">
+  <diagram name="Sequence" id="sequence-template">
+    <mxGraphModel dx="800" dy="600" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1000" pageHeight="700" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <!-- Lifelines -->
+        <mxCell id="actor-1" value="Actor" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;size=40" vertex="1" parent="1">
+          <mxGeometry x="80" y="40" width="120" height="520" as="geometry" />
+        </mxCell>
+        <mxCell id="actor-2" value="Entry point / API" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;size=40" vertex="1" parent="1">
+          <mxGeometry x="320" y="40" width="120" height="520" as="geometry" />
+        </mxCell>
+        <mxCell id="actor-3" value="Internal component" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;size=40" vertex="1" parent="1">
+          <mxGeometry x="560" y="40" width="120" height="520" as="geometry" />
+        </mxCell>
+        <mxCell id="actor-4" value="Downstream trusting consumer" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;size=40" vertex="1" parent="1">
+          <mxGeometry x="800" y="40" width="120" height="520" as="geometry" />
+        </mxCell>
+
+        <!-- Messages (replace y-offsets / labels per real flow) -->
+        <mxCell id="msg-1" value="1. Request (untrusted input)" style="html=1;verticalAlign=bottom;endArrow=block;elbow=vertical;startArrow=none;dashed=0;strokeColor=#000000" edge="1" parent="1" source="actor-1" target="actor-2">
+          <mxGeometry x="-0.1" y="30" relative="1" as="geometry">
+            <mxPoint as="sourcePoint" />
+            <mxPoint as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg-2" value="2. Processes input, writes shared state" style="html=1;verticalAlign=bottom;endArrow=block;elbow=vertical;startArrow=none;dashed=0;strokeColor=#000000" edge="1" parent="1" source="actor-2" target="actor-3">
+          <mxGeometry x="-0.1" y="120" relative="1" as="geometry">
+            <mxPoint as="sourcePoint" />
+            <mxPoint as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg-3" value="3. Later: reads shared state\n(no provenance check)" style="html=1;verticalAlign=bottom;endArrow=block;elbow=vertical;startArrow=none;dashed=1;strokeColor=#d79b00;fontColor=#d79b00" edge="1" parent="1" source="actor-3" target="actor-4">
+          <mxGeometry x="-0.1" y="220" relative="1" as="geometry">
+            <mxPoint as="sourcePoint" />
+            <mxPoint as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg-4" value="4. Impact realized" style="html=1;verticalAlign=bottom;endArrow=block;elbow=vertical;startArrow=none;dashed=0;strokeColor=#b85450;fontColor=#b85450" edge="1" parent="1" source="actor-4" target="actor-1">
+          <mxGeometry x="-0.1" y="320" relative="1" as="geometry">
+            <mxPoint as="sourcePoint" />
+            <mxPoint as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
