@@ -89,6 +89,10 @@ This repository does not contain, and will not accept via contribution, weaponiz
 
 ## About
 
-Rich Security Research is built and maintained by **Rich ([@RichJJ98](https://github.com/RichJJ98))** — cybersecurity professional, penetration tester, and educator teaching infosec fundamentals to students aged 10–15.
+**Rich Security Research** is maintained by **Joel Lemos Peck'er** (**[@RichJJ98](https://github.com/RichJJ98)**) — Application Security (AppSec) and Vulnerability Researcher focused on root-cause analysis, architectural trust boundaries, and defensive detection engineering.
+
+* **Portfolio & Research Hub:** [richjj98.github.io](https://richjj98.github.io/)
+* **LinkedIn:** [Joel Lemos Peck'er](https://www.linkedin.com/in/joel-lemos-peck-er/)
+* **Engineering & Tooling:** Nexora Labs ([Firmware Auditor](https://github.com/RichJJ98/firmware-auditor) · [AegisDrop](https://github.com/RichJJ98/aegisdrop))
 
 **License:** all research, methodology documents, and templates in this repository are licensed under [CC BY 4.0](./LICENSE) — reuse and adaptation are welcome with attribution.
